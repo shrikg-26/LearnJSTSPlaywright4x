@@ -23,9 +23,9 @@ let myVar = "uppercase M";
 let myvar = "lowercase v"; // Valid identifier (case-sensitive, different from myVar)
 
 let Café = "contains a non-ASCII character"; // Valid identifier (contains a non-ASCII character)
-let 你 好 = "contains Chinese characters"; // Valid identifier (contains Chinese characters)
+let 你好 = "contains Chinese characters"; // Valid identifier (contains Chinese characters)
 let \u0061 = "contains a Unicode escape sequence"; // Valid identifier (contains a Unicode escape sequence)
-let \u{1F600} = "contains a Unicode code point"; // Valid identifier (contains a Unicode code point)
+let \u{10400} = "contains a Unicode code point"; // Valid identifier (contains a Unicode code point)
 
 //let my-name = "Invalid Identifier"; // Invalid identifier (contains a hyphen)
 //let my name = "Invalid Identifier"; // Invalid identifier (contains a space)
