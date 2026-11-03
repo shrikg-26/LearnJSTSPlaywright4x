@@ -1,0 +1,47 @@
+<svg width="1000" height="520" viewBox="0 0 1000 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Repository roadmap</title>
+  <desc id="desc">A roadmap showing chapter progression from JavaScript basics to advanced concepts and Playwright.</desc>
+  <defs>
+    <linearGradient id="grad" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="520" fill="#f8fafc"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="50" y="65" width="170" height="80" rx="16" fill="#dbeafe"/>
+    <text x="80" y="103" fill="#1e3a8a" font-size="18" font-weight="700">00</text>
+    <text x="115" y="103" fill="#1e3a8a" font-size="18" font-weight="700">Prompt Eng</text>
+
+    <rect x="260" y="145" width="170" height="80" rx="16" fill="#dcfce7"/>
+    <text x="290" y="183" fill="#166534" font-size="18" font-weight="700">01</text>
+    <text x="325" y="183" fill="#166534" font-size="18" font-weight="700">Basics</text>
+
+    <rect x="470" y="225" width="170" height="80" rx="16" fill="#fef3c7"/>
+    <text x="500" y="263" fill="#92400e" font-size="18" font-weight="700">02</text>
+    <text x="535" y="263" fill="#92400e" font-size="18" font-weight="700">Keywords</text>
+
+    <rect x="680" y="305" width="170" height="80" rx="16" fill="#fae8ff"/>
+    <text x="710" y="343" fill="#7e22ce" font-size="18" font-weight="700">03</text>
+    <text x="745" y="343" fill="#7e22ce" font-size="18" font-weight="700">Literals</text>
+
+    <path d="M220 105 H260 M430 185 H470 M640 265 H680" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+    <path d="M850 345 L900 345 L900 430 L80 430 L80 420" stroke="url(#grad)" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+    <g>
+      <rect x="35" y="380" width="330" height="110" rx="18" fill="#0f172a"/>
+      <text x="60" y="420" fill="#f8fafc" font-size="18" font-weight="700">Core JavaScript</text>
+      <text x="60" y="455" fill="#cbd5e1" font-size="16">Operators • Logic • Values</text>
+    </g>
+    <g>
+      <rect x="415" y="380" width="320" height="110" rx="18" fill="#1d4ed8"/>
+      <text x="445" y="420" fill="#f8fafc" font-size="18" font-weight="700">TypeScript</text>
+      <text x="445" y="455" fill="#dbeafe" font-size="16">Types and tooling</text>
+    </g>
+    <g>
+      <rect x="785" y="380" width="160" height="110" rx="18" fill="#0f766e"/>
+      <text x="815" y="420" fill="#f0fdfa" font-size="18" font-weight="700">Playwright</text>
+      <text x="815" y="455" fill="#ccfbf1" font-size="16">Automation</text>
+    </g>
+  </g>
+</svg>

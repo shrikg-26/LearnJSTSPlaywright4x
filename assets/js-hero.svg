@@ -1,0 +1,37 @@
+<svg width="1200" height="420" viewBox="0 0 1200 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">JavaScript, TypeScript, and Playwright learning banner</title>
+  <desc id="desc">A colourful banner showing JavaScript and browser automation themes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f8fafc" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#e2e8f0" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="420" fill="url(#bg)" rx="22"/>
+  <circle cx="1020" cy="90" r="90" fill="#facc15" opacity="0.15"/>
+  <circle cx="1080" cy="300" r="120" fill="#22c55e" opacity="0.1"/>
+  <g transform="translate(70 70)">
+    <rect x="0" y="0" width="360" height="260" rx="22" fill="url(#card)" stroke="rgba(255,255,255,0.2)"/>
+    <text x="34" y="70" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700">JS</text>
+    <text x="34" y="125" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="800">Learn</text>
+    <text x="34" y="178" fill="#a5f3fc" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="600">TypeScript</text>
+    <text x="34" y="216" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="22">Playwright</text>
+  </g>
+  <g transform="translate(520 60)">
+    <rect x="0" y="0" width="560" height="260" rx="22" fill="rgba(15,23,42,0.32)" stroke="rgba(255,255,255,0.15)"/>
+    <text x="30" y="62" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="2">LEARNING PATH</text>
+    <text x="30" y="112" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800">JavaScript</text>
+    <text x="30" y="160" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="24">Fundamentals • Operators • Logic • Automation</text>
+    <g fill="#f8fafc">
+      <circle cx="40" cy="200" r="8"/>
+      <circle cx="215" cy="200" r="8"/>
+      <circle cx="390" cy="200" r="8"/>
+      <path d="M48 200 H207 M223 200 H382" stroke="#94a3b8" stroke-width="3"/>
+    </g>
+    <text x="30" y="245" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="18">From basics to browser automation</text>
+  </g>
+</svg>
