@@ -1,0 +1,23 @@
+{
+  "name": "learnjstsplaywright4x",
+  "version": "1.0.0",
+  "description": "<p align=\"center\">\r   <img src=\"./assets/js-hero.svg\" alt=\"JavaScript, TypeScript, and Playwright learning banner\" width=\"100%\" />\r </p>",
+  "homepage": "https://github.com/shrikg-26/LearnJSTSPlaywright4x#readme",
+  "bugs": {
+    "url": "https://github.com/shrikg-26/LearnJSTSPlaywright4x/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shrikg-26/LearnJSTSPlaywright4x.git"
+  },
+  "license": "ISC",
+  "author": "Shri Vidya",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}
