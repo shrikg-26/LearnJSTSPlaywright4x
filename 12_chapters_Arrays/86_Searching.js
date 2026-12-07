@@ -1,4 +1,4 @@
-/* let results = ["pass", "fail", "pass", "error", "fail"];
+ let results = ["pass", "fail", "pass", "error", "fail"];
 
 let x =results.indexOf("fail"); //1
 let y = results.indexOf("skip");  // -1
@@ -72,7 +72,7 @@ console.log(nestedTags.flat()); // ["smoke", "login", "cart", "payment"]
 // 5. .reduce() -> Combine all numbers into ONE total value
 const durations = [ 100, 150, 250 ];
 const totalTime = durations.reduce((sum, time) => sum + time, 0);
-console.log(totalTime);   // 500  */
+console.log(totalTime);   // 500
 
 //testUser object and accessing its properties using dot notation and bracket notation
 const testUser = {
